@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonPicture xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="ea47a483-b91c-4179-8107-f9621810fd5d">
+  <name>ВУ_ЗаполнитьНаОсновании</name>
+  <synonym>
+    <key>ru</key>
+    <value>Заполнить на основании</value>
+  </synonym>
+</mdclass:CommonPicture>

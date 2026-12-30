@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="b31f6698-044e-4f33-ad2a-42f2292b14da">
+  <name>ВУ_Вендинг</name>
+  <synonym>
+    <key>ru</key>
+    <value>Вендинг</value>
+  </synonym>
+  <includeHelpInContents>true</includeHelpInContents>
+  <includeInCommandInterface>true</includeInCommandInterface>
+  <content>InformationRegister.ВУ_ТранзакцииВыдачиВозвраты</content>
+  <content>InformationRegister.ВУ_Выдачи</content>
+  <content>AccumulationRegister.ВУ_ВыдачиНоменклатуры</content>
+  <content>Report.ВУ_ДинамикаВыдачиНоменклатуры</content>
+  <content>InformationRegister.ВУ_НастройкаВнутреннееПотребление</content>
+  <content>InformationRegister.ВУ_ОборотыВыдачиВозвраты</content>
+  <content>Report.ВУ_АналитикаПоАппаратам</content>
+  <content>Report.ВУ_АналитикаПоВыдачам</content>
+  <content>Report.ВУ_Аналитика</content>
+  <subsystems>Документы</subsystems>
+  <parentSubsystem>Subsystem.ВУ_РСКИТ</parentSubsystem>
+</mdclass:Subsystem>

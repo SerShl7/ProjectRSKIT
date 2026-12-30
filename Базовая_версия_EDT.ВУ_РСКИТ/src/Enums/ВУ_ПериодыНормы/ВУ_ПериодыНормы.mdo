@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="0fafecc8-7cf2-4fc4-a803-306ad48026a6">
+  <producedTypes>
+    <refType typeId="eac5712c-0872-47fa-8727-ddd57e85fbca" valueTypeId="46a58771-c1f2-4de6-bde8-453933c8a398"/>
+    <listType typeId="370ce7e9-0250-4d3b-90e2-fc588ccabc06" valueTypeId="2b47ba7a-05d5-460c-b1a3-7f6206f01044"/>
+    <managerType typeId="f74123df-eee3-456f-ad75-6a16724c7346" valueTypeId="d2f0b62b-3ee3-4f48-ab42-f68cfcce97a1"/>
+  </producedTypes>
+  <name>ВУ_ПериодыНормы</name>
+  <synonym>
+    <key>ru</key>
+    <value>Периоды нормы (ВУ)</value>
+  </synonym>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Order</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Ref</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <listPresentation>
+    <key>ru</key>
+    <value>Периоды нормы (ВУ)</value>
+  </listPresentation>
+  <enumValues uuid="7f03915e-ff02-49ae-9df5-8493f9fbbb64">
+    <name>День</name>
+    <synonym>
+      <key>ru</key>
+      <value>День</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="6e3668f5-b7c4-4251-a494-69c50a89373c">
+    <name>Неделя</name>
+    <synonym>
+      <key>ru</key>
+      <value>Неделя</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="d6481562-f045-4d7d-abd4-9e338a793c97">
+    <name>Месяц</name>
+    <synonym>
+      <key>ru</key>
+      <value>Месяц</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="916a8b40-55b0-47e7-b426-15a39ecc4bf5">
+    <name>Квартал</name>
+    <synonym>
+      <key>ru</key>
+      <value>Квартал</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="54e07fde-6e99-44ec-b6fc-30713ca2cf3a">
+    <name>Полугодие</name>
+    <synonym>
+      <key>ru</key>
+      <value>Полугодие</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="addc44c0-1ccc-441b-9e80-8961725e9277">
+    <name>Год</name>
+    <synonym>
+      <key>ru</key>
+      <value>Год</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

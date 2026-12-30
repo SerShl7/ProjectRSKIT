@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="4e0304f2-557a-4875-a2b2-fadd073f1354">
+  <producedTypes>
+    <managerType typeId="ddf771d8-d425-4121-be1b-4d492f852377" valueTypeId="fc8aa38a-60a5-423b-981c-670934668c57"/>
+    <valueManagerType typeId="b5c69671-7a3d-472c-80aa-e5dbb209126c" valueTypeId="1616bf5c-93e3-42d5-b1cc-922dcc49a4f2"/>
+    <valueKeyType typeId="493b98b1-b2f8-4a98-a5c3-3ce6b41cdbaf" valueTypeId="43c04ce4-c112-4b5d-a93e-7c2540047b26"/>
+  </producedTypes>
+  <name>ВУ_КатегорияСИЗ</name>
+  <synonym>
+    <key>ru</key>
+    <value>Категория СИЗ</value>
+  </synonym>
+  <type>
+    <types>CatalogRef.ВУ_СтруктураКаталога</types>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <defaultForm>CommonForm.ВУ_ФормаКонстантРСКИТ</defaultForm>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <choiceFoldersAndItems>Folders</choiceFoldersAndItems>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

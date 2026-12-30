@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<cmi:CommandInterface xmlns:cmi="http://g5.1c.ru/v8/dt/cmi">
+  <commandsVisibility>
+    <visibilityFragments>
+      <command>Constant.ВУ_ПортСервераРСКИТ.StandardCommand.Open</command>
+      <visible/>
+    </visibilityFragments>
+    <visibilityFragments>
+      <command>Constant.ВУ_АдресСервераРСКИТ.StandardCommand.Open</command>
+      <visible/>
+    </visibilityFragments>
+  </commandsVisibility>
+  <subsystemsOrder>
+    <subsystems>Subsystem.ВУ_РСКИТ.Subsystem.ВУ_СкладыИАппараты</subsystems>
+    <subsystems>Subsystem.ВУ_РСКИТ.Subsystem.ВУ_Каталог</subsystems>
+    <subsystems>Subsystem.ВУ_РСКИТ.Subsystem.ВУ_СотрудникиИНормы</subsystems>
+    <subsystems>Subsystem.ВУ_РСКИТ.Subsystem.ВУ_ИсточникиЗатрат</subsystems>
+    <subsystems>Subsystem.ВУ_РСКИТ.Subsystem.ВУ_Экспедиция</subsystems>
+    <subsystems>Subsystem.ВУ_РСКИТ.Subsystem.ВУ_Вендинг</subsystems>
+  </subsystemsOrder>
+</cmi:CommandInterface>

@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="bf2bff72-7a15-45c3-b74c-5afb2f40d254">
+  <producedTypes>
+    <selectionType typeId="99c09f64-26dd-4854-b6b1-a51b15dd661e" valueTypeId="1b39cf63-e4db-4de5-b8fe-8d65f2c7331b"/>
+    <listType typeId="f1f8dc8d-77ce-412d-800e-bef54d21a141" valueTypeId="57483170-355f-4fce-8750-a98253d1c1b0"/>
+    <managerType typeId="3b1e0b08-f604-456e-9912-626c9afaf5a9" valueTypeId="3c9e0d47-7f20-4b09-b6bf-363418b05b2b"/>
+    <recordSetType typeId="a1450119-c4a9-457e-8138-3af85131a2b7" valueTypeId="03f39f19-4c39-4e58-8997-25dc68581ed7"/>
+    <recordKeyType typeId="d111668f-932f-44e3-8ce9-6bb2f6208a82" valueTypeId="3715a320-7bcc-4b63-b741-75d082c56009"/>
+    <recordType typeId="9a1ff51f-54a0-403d-b2a3-9a55b3d10846" valueTypeId="423974f4-db54-433f-8c18-f363382f598e"/>
+    <recordManagerType typeId="9ce860df-9b80-439a-ab00-2d5009187794" valueTypeId="9fe95c25-f6a5-4196-870b-d418c922d95b"/>
+  </producedTypes>
+  <name>ВУ_ШаблоныНормСотрудников</name>
+  <synonym>
+    <key>ru</key>
+    <value>Шаблоны норм сотрудников (ВУ)</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <editType>InDialog</editType>
+  <defaultListForm>InformationRegister.ВУ_ШаблоныНормСотрудников.Form.ФормаСписка</defaultListForm>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Active</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>LineNumber</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Recorder</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Period</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <recordPresentation>
+    <key>ru</key>
+    <value>Шаблон нормы (ВУ)</value>
+  </recordPresentation>
+  <extendedRecordPresentation>
+    <key>ru</key>
+    <value>Шаблон нормы сотрудника (ВУ)</value>
+  </extendedRecordPresentation>
+  <listPresentation>
+    <key>ru</key>
+    <value>Шаблоны норм сотрудника (ВУ)</value>
+  </listPresentation>
+  <extendedListPresentation>
+    <key>ru</key>
+    <value>Шаблоны норм сотрудников (ВУ)</value>
+  </extendedListPresentation>
+  <dimensions uuid="4d2beea3-45cb-4d26-8316-9bd8ff7c0387">
+    <name>Сотрудники</name>
+    <synonym>
+      <key>ru</key>
+      <value>Сотрудники</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.ВУ_СотрудникиИНормы</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillFromFillingValue>true</fillFromFillingValue>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <master>true</master>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+  <dimensions uuid="fe1d0747-96a3-412f-8d26-90d4a8704d4b">
+    <name>ШаблонНормы</name>
+    <synonym>
+      <key>ru</key>
+      <value>Шаблон нормы</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.ВУ_ШаблоныНорм</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+  <forms uuid="52baa228-86f1-4fd1-aabb-abb2947f2e66">
+    <name>ФормаСписка</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма списка</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+</mdclass:InformationRegister>

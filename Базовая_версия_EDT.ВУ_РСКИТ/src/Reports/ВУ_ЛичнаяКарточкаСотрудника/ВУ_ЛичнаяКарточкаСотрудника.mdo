@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Report xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="8bf52fd6-87b7-4c2d-acec-20c47dd557eb">
+  <producedTypes>
+    <objectType typeId="6a025e8c-d5f1-4b7f-a6e4-90241fe17a8e" valueTypeId="af1423e3-9662-42e7-8152-0e0e43572d0a"/>
+    <managerType typeId="1a78b30c-2476-4711-8674-b9352d58667c" valueTypeId="6d32a023-e6b5-45ca-933f-9f769ada43e8"/>
+  </producedTypes>
+  <name>ВУ_ЛичнаяКарточкаСотрудника</name>
+  <synonym>
+    <key>ru</key>
+    <value>Личная карточка учета выдачи СИЗ (ВУ)</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <defaultForm>Report.ВУ_ЛичнаяКарточкаСотрудника.Form.ФормаОтчета</defaultForm>
+  <attributes uuid="4e2b7a0a-4dee-443e-8066-44b67adfa540">
+    <name>Сотрудник</name>
+    <synonym>
+      <key>ru</key>
+      <value>Сотрудник</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.ВУ_СотрудникиИНормы</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+  </attributes>
+  <attributes uuid="8dae7a80-48d5-4c5a-8339-ce031f581970">
+    <name>ДатаНачала</name>
+    <synonym>
+      <key>ru</key>
+      <value>Дата начала</value>
+    </synonym>
+    <type>
+      <types>Date</types>
+      <dateQualifiers>
+        <dateFractions>Date</dateFractions>
+      </dateQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <attributes uuid="a8d8fbd1-dfa1-4120-bc58-3fa3b870ef19">
+    <name>ДатаКонца</name>
+    <synonym>
+      <key>ru</key>
+      <value>Дата окончания</value>
+    </synonym>
+    <type>
+      <types>Date</types>
+      <dateQualifiers>
+        <dateFractions>Date</dateFractions>
+      </dateQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <forms uuid="9f22eb3c-ad02-4656-954a-520d3e2a3bc0">
+    <name>ФормаОтчета</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <templates uuid="d9322423-aaa2-43e8-8c2b-5860856b5d02">
+    <name>МакетЛК</name>
+    <synonym>
+      <key>ru</key>
+      <value>Макет ЛК</value>
+    </synonym>
+  </templates>
+</mdclass:Report>

@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="08dda843-4bbc-450c-81c6-833dd72c9e52">
+  <producedTypes>
+    <refType typeId="53e1a92e-ca55-4aa9-be88-1ff621f077a6" valueTypeId="94162442-e993-466e-a546-caf6d1e4cd37"/>
+    <listType typeId="4ebce014-4798-4a59-94b4-61f2a5e80d84" valueTypeId="d44e5344-6836-4391-9604-bd2534f45769"/>
+    <managerType typeId="ec72ea3a-b937-49f5-932b-c456ab413d5a" valueTypeId="7b9e94b0-d307-43b1-aca5-61ac20c9ec58"/>
+  </producedTypes>
+  <name>ВУ_ТипТранзакции</name>
+  <synonym>
+    <key>ru</key>
+    <value>Тип транзакции</value>
+  </synonym>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Order</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Ref</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="cc7df7e7-0bcd-4ea2-99f9-4f8292080768">
+    <name>ISSUE</name>
+    <synonym>
+      <key>ru</key>
+      <value>ISSUE</value>
+    </synonym>
+    <comment>Выдача ТМЦ</comment>
+  </enumValues>
+  <enumValues uuid="506a71d5-37fc-4e2c-a2da-e069c8f8d635">
+    <name>RETURN</name>
+    <synonym>
+      <key>ru</key>
+      <value>RETURN</value>
+    </synonym>
+    <comment>Возврат ТМЦ</comment>
+  </enumValues>
+</mdclass:Enum>

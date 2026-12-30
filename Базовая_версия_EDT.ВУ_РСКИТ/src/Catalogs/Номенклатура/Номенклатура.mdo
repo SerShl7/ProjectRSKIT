@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="6af98589-991a-43d2-9d13-9e9e7333324c" extendedConfigurationObject="30a80096-30af-4416-878d-01bdfd0488a9">
+  <producedTypes>
+    <objectType typeId="941fb83a-dcc4-471b-90f7-54b0c3f04fca" valueTypeId="527e0ed0-cf9d-4892-a0c0-9838c404bbb2"/>
+    <refType typeId="6c252a4d-c329-450c-9930-f0a6fc6d0da2" valueTypeId="14d0e2a0-1bd1-4c59-9ec5-f0c6f09e32c6"/>
+    <selectionType typeId="1f524eec-22f7-458e-a9e7-0355ad829767" valueTypeId="0b30fd5f-ea25-49bf-9761-7a8f3838a0ee"/>
+    <listType typeId="0d10d230-8ec1-4766-a1ba-cdf8bd5530f5" valueTypeId="4645e647-8fcc-4e25-a038-f29ffa1e2edf"/>
+    <managerType typeId="2402f12e-7d10-48f6-8747-e0a69b6ec088" valueTypeId="2300e7ca-e60e-4cb3-9d01-b8c737092a50"/>
+  </producedTypes>
+  <name>Номенклатура</name>
+  <synonym>
+    <key>ru</key>
+    <value>Номенклатура</value>
+  </synonym>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:CatalogExtension">
+    <synonym>Extended</synonym>
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    <hierarchical>Checked</hierarchical>
+    <hierarchyType>Checked</hierarchyType>
+    <codeLength>Checked</codeLength>
+    <codeAllowedLength>Checked</codeAllowedLength>
+    <descriptionLength>Checked</descriptionLength>
+    <codeType>Checked</codeType>
+  </extension>
+  <hierarchical>true</hierarchical>
+  <codeLength>11</codeLength>
+  <descriptionLength>100</descriptionLength>
+  <codeType>String</codeType>
+</mdclass:Catalog>

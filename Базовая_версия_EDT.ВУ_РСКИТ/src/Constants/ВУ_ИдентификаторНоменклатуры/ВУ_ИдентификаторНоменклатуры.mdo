@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="30e2e2c2-34ee-4f4f-920b-f2539c4a5642">
+  <producedTypes>
+    <managerType typeId="8677b093-d99e-43e8-851d-18a9d59e0cd5" valueTypeId="5e1717dc-3d6b-4432-9dc2-077adb39df94"/>
+    <valueManagerType typeId="606b89e6-08bb-48fc-a30b-14a3b4d93d0a" valueTypeId="ffe2726b-25f3-4f16-bb06-d5c890c8ceec"/>
+    <valueKeyType typeId="a423b640-7d07-45d8-9e8e-1c4a507c4598" valueTypeId="4510408b-4715-47e6-b6bb-cd9ab0d2792c"/>
+  </producedTypes>
+  <name>ВУ_ИдентификаторНоменклатуры</name>
+  <synonym>
+    <key>ru</key>
+    <value>Идентификатор номенклатуры (ВУ)</value>
+  </synonym>
+  <type>
+    <types>String</types>
+    <stringQualifiers>
+      <length>10</length>
+    </stringQualifiers>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <defaultForm>CommonForm.ВУ_ФормаКонстантРСКИТ</defaultForm>
+  <extendedPresentation>
+    <key>ru</key>
+    <value>Настройки сервера РСКИТ</value>
+  </extendedPresentation>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <fillChecking>ShowError</fillChecking>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

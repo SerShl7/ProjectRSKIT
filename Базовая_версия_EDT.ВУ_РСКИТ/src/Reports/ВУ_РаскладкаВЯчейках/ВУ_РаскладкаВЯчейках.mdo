@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Report xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="c8ddc1bd-7136-4d72-add9-1500184186e3">
+  <producedTypes>
+    <objectType typeId="67b160a7-87e3-4b2e-9c12-8a1186c4e957" valueTypeId="5be0c787-d709-4d63-8796-a220966d6b3a"/>
+    <managerType typeId="8641182e-57f7-4c36-8882-94bf75ad243e" valueTypeId="2bcf5b7e-1991-4817-971a-a3bddd640c90"/>
+  </producedTypes>
+  <name>ВУ_РаскладкаВЯчейках</name>
+  <synonym>
+    <key>ru</key>
+    <value>Раскладка в ячейках (ВУ)</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <mainDataCompositionSchema>Report.ВУ_РаскладкаВЯчейках.Template.ОсновнаяСхемаКомпоновкиДанных</mainDataCompositionSchema>
+  <templates uuid="6b9bc18e-4777-4b48-8c3f-356f4af1779b">
+    <name>ОсновнаяСхемаКомпоновкиДанных</name>
+    <synonym>
+      <key>ru</key>
+      <value>Основная схема компоновки данных</value>
+    </synonym>
+    <templateType>DataCompositionSchema</templateType>
+  </templates>
+</mdclass:Report>

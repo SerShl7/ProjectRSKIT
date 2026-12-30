@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="cd1d3083-a029-4c50-b1db-267186ee93c2">
+  <producedTypes>
+    <objectType typeId="9d4d54bf-beae-4ae9-b6ad-a847a96286e7" valueTypeId="ed59d0ac-4d04-4c7b-8ce5-abbc8acef3f5"/>
+    <refType typeId="1881a4bc-9650-40ec-b39e-d459ab6e5643" valueTypeId="78232f1d-a6bc-497c-b5ab-f64d76c3e074"/>
+    <selectionType typeId="01524f5e-3bf2-42ca-9821-8c7069376856" valueTypeId="e006e3e0-aa2f-4e14-937c-8ad000aca650"/>
+    <listType typeId="9343cbf1-8a80-41a9-84e0-8744dacae125" valueTypeId="61da962b-36b2-446d-ac0b-fd6e28e9cdf9"/>
+    <managerType typeId="fc81092e-1602-4cc7-8100-51f7ff1d89d6" valueTypeId="19790727-4bb8-43c9-a977-4b61b10b4101"/>
+  </producedTypes>
+  <name>ВУ_ТипыИсточниковЗатрат</name>
+  <synonym>
+    <key>ru</key>
+    <value>Типы источников затрат (ВУ)</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Catalog.ВУ_ТипыИсточниковЗатрат.StandardAttribute.Description</inputByString>
+  <inputByString>Catalog.ВУ_ТипыИсточниковЗатрат.StandardAttribute.Code</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>6</codeLength>
+  <descriptionLength>50</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+  <defaultListForm>Catalog.ВУ_ТипыИсточниковЗатрат.Form.ФормаСписка</defaultListForm>
+  <attributes uuid="720e78b7-67b0-48cc-b1bd-30d0dff25cbb">
+    <name>Идентификатор</name>
+    <synonym>
+      <key>ru</key>
+      <value>Идентификатор</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>10</precision>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <forms uuid="92b6f513-a273-43e4-b7ff-fd1c15b0d700">
+    <name>ФормаСписка</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма списка</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+</mdclass:Catalog>

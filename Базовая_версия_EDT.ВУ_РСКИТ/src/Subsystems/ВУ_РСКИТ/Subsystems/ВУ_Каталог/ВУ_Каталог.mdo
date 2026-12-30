@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="0d1e2223-ffb9-4fc8-b91e-e9157cbc313f">
+  <name>ВУ_Каталог</name>
+  <synonym>
+    <key>ru</key>
+    <value>Каталог</value>
+  </synonym>
+  <includeHelpInContents>true</includeHelpInContents>
+  <includeInCommandInterface>true</includeInCommandInterface>
+  <picture xsi:type="core:PictureRef">
+    <picture>CommonPicture.ВУ_ТМЦ</picture>
+  </picture>
+  <content>InformationRegister.ВУ_КаталогНоменклатуры</content>
+  <content>Catalog.ВУ_СтруктураКаталога</content>
+  <content>Catalog.Номенклатура</content>
+  <parentSubsystem>Subsystem.ВУ_РСКИТ</parentSubsystem>
+</mdclass:Subsystem>

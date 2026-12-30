@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="b77f39fa-1de6-4f95-b129-d5585be23b1a" extendedConfigurationObject="be67da8a-1fe7-42ed-bebd-f35d6375ba2b">
+  <producedTypes>
+    <objectType typeId="3c10f762-9f3c-49f6-a568-b15d851dce84" valueTypeId="6c5a6ff5-41e7-4e96-b9b0-2d3dfc34f05a"/>
+    <refType typeId="12811535-aba7-4c47-aec6-2a3618ae2fba" valueTypeId="d420c8c2-2e16-4d21-9a66-817e3fe82a73"/>
+    <selectionType typeId="913ccda1-dc77-4f86-87fa-b402b305bc26" valueTypeId="d20d5ca3-a085-49cb-be4a-8fc2a3df8ff8"/>
+    <listType typeId="d1c70669-2c97-4336-be6a-9fac85749e63" valueTypeId="f924ac75-ba8c-457e-a3bc-8e8287715fb4"/>
+    <managerType typeId="e52d9007-8a97-45b4-a1cf-dab52f777108" valueTypeId="1e06a10e-2797-4abf-8f2e-6d0b28186209"/>
+  </producedTypes>
+  <name>Организации</name>
+  <synonym>
+    <key>ru</key>
+    <value>Организации</value>
+  </synonym>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:CatalogExtension">
+    <synonym>Extended</synonym>
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+</mdclass:Catalog>

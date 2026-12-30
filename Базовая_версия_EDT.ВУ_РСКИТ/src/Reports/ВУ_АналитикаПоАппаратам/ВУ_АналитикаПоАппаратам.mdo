@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Report xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="01ae495a-d47c-4435-be2f-682a4b7f5a77">
+  <producedTypes>
+    <objectType typeId="850639d4-4b1d-4449-aa86-f350861fb27d" valueTypeId="88b52fc9-a556-4009-940b-e375835667a0"/>
+    <managerType typeId="b7faa78b-18a9-49c3-983e-235fc755dba7" valueTypeId="4a97f6d5-f46c-4ef2-a0af-1e2ac6f2edde"/>
+  </producedTypes>
+  <name>ВУ_АналитикаПоАппаратам</name>
+  <synonym>
+    <key>ru</key>
+    <value>Гистограмма по аппаратам</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <defaultForm>Report.ВУ_АналитикаПоАппаратам.Form.ФормаОтчета</defaultForm>
+  <forms uuid="4b55b388-2dd5-4f3b-beda-3377d944d9b1">
+    <name>ФормаОтчета</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+</mdclass:Report>

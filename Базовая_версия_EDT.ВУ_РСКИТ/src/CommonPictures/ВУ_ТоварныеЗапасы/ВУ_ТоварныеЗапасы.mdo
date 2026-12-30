@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonPicture xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="bb758485-1aa6-4d58-bb86-f74c21857582">
+  <name>ВУ_ТоварныеЗапасы</name>
+  <synonym>
+    <key>ru</key>
+    <value>Товарные запасы</value>
+  </synonym>
+</mdclass:CommonPicture>

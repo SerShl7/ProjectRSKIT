@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="e50c0cf8-0d4b-4254-8645-66342159ec9c">
+  <producedTypes>
+    <managerType typeId="e836d295-4640-41d1-aa25-46297d0fdc3a" valueTypeId="fe2bce7e-170e-4dc0-8cc2-39dcdb23c0d8"/>
+    <valueManagerType typeId="75feffef-7a57-48e8-85cf-7f48d9b3fe2c" valueTypeId="293bd43f-187d-4f61-8e7e-c7b0897fbcd3"/>
+    <valueKeyType typeId="114d77a3-d183-42c0-b425-52ab069ab166" valueTypeId="c9a3e84e-240b-4896-91bc-e1b32cb5113c"/>
+  </producedTypes>
+  <name>ВУ_АдресСервераРСКИТ</name>
+  <synonym>
+    <key>ru</key>
+    <value>Адрес сервера РСКИТ</value>
+  </synonym>
+  <type>
+    <types>String</types>
+    <stringQualifiers>
+      <length>30</length>
+    </stringQualifiers>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <defaultForm>CommonForm.ВУ_ФормаКонстантРСКИТ</defaultForm>
+  <extendedPresentation>
+    <key>ru</key>
+    <value>Настройки сервера РСКИТ</value>
+  </extendedPresentation>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <fillChecking>ShowError</fillChecking>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

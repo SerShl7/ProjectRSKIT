@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:AccumulationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="ba3b6443-152b-42fa-9b0c-bd4f224aa263">
+  <producedTypes>
+    <selectionType typeId="386a4dae-e8a1-4362-970a-953a3a9b6349" valueTypeId="b88cf38a-912e-4b37-a415-a1fb7ddc4678"/>
+    <listType typeId="1e1b3821-5e8a-4f70-b7d3-78185bea2645" valueTypeId="a76bf3d9-430a-49a1-9fa9-ff63141cc647"/>
+    <managerType typeId="ba4bc798-1a20-446d-8f52-d4a8f0498135" valueTypeId="f2efbde7-e61c-403b-93c2-08725c94503d"/>
+    <recordSetType typeId="53314bc0-0492-490a-aed4-ebdb3e2cc5a7" valueTypeId="26cbac84-454a-4177-930e-f5f9cd2709c4"/>
+    <recordKeyType typeId="304e1bdf-da43-4f25-9efa-d64598ba64f6" valueTypeId="1d602ac4-8ca5-4cea-b135-133bcbdba03e"/>
+    <recordType typeId="7187a573-f5ca-4af0-8822-3fd933346e7c" valueTypeId="69576697-bb2a-43c1-84ce-4885bedfdab0"/>
+  </producedTypes>
+  <name>ВУ_ВыдачиНоменклатуры</name>
+  <synonym>
+    <key>ru</key>
+    <value>Выдачи номенклатуры (ВУ)</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <registerType>Turnovers</registerType>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Active</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>LineNumber</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Recorder</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Period</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <enableTotalsSplitting>true</enableTotalsSplitting>
+  <resources uuid="fe6e8cee-136f-47c0-b3e7-27bb465c212d">
+    <name>Количество</name>
+    <synonym>
+      <key>ru</key>
+      <value>Количество</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>15</precision>
+        <scale>3</scale>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+  </resources>
+  <dimensions uuid="5ddb58cc-d304-4e66-aa38-78140c870150">
+    <name>ВендинговыйАппарат</name>
+    <synonym>
+      <key>ru</key>
+      <value>Вендинговый аппарат</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.ВУ_ВендинговыеАппараты</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <useInTotals>true</useInTotals>
+  </dimensions>
+  <dimensions uuid="2858656f-b60a-4eab-89f0-2128eb15ba23">
+    <name>Сотрудник</name>
+    <synonym>
+      <key>ru</key>
+      <value>Сотрудник</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.ВУ_СотрудникиИНормы</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <useInTotals>true</useInTotals>
+  </dimensions>
+  <dimensions uuid="7b011823-ed2b-49ed-af68-8c2ee2785f08">
+    <name>Номенклатура</name>
+    <synonym>
+      <key>ru</key>
+      <value>Номенклатура</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Номенклатура</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <useInTotals>true</useInTotals>
+  </dimensions>
+  <dimensions uuid="d96d8936-6349-4150-83c6-bb9f831dbd66">
+    <name>ИсточникЗатрат</name>
+    <synonym>
+      <key>ru</key>
+      <value>Источник затрат</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.ВУ_ИсточникиЗатрат</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <useInTotals>true</useInTotals>
+  </dimensions>
+</mdclass:AccumulationRegister>

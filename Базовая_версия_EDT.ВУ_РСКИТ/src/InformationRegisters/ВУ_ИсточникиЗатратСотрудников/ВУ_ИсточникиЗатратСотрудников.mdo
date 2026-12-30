@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="791e1be1-0bcb-4f3c-922e-f712e1acb62b">
+  <producedTypes>
+    <selectionType typeId="063b09cb-d692-4337-aa58-722256f0b383" valueTypeId="478e712a-7afd-4f61-a2ed-0e826ca060b7"/>
+    <listType typeId="d3208d88-826f-4411-9810-717957f806f2" valueTypeId="9cae95a6-16cb-4762-a017-c3ac4e154f4b"/>
+    <managerType typeId="891b6b51-7c5f-42aa-877b-fc71b15bc56b" valueTypeId="28467bae-b2de-45ee-935d-fd1d12c55143"/>
+    <recordSetType typeId="70c45f80-fd50-41a6-96f5-023fe21dc6b9" valueTypeId="f03ba470-43ac-48cd-ae2d-07dafaf6f6e6"/>
+    <recordKeyType typeId="331c5543-9f9b-48c9-8de6-0d05f3fa5b3b" valueTypeId="dbf02a4e-dea4-471f-92aa-e879251346fc"/>
+    <recordType typeId="40f2ed88-ecc4-442b-9772-2f7a984554f4" valueTypeId="947c37a9-7899-44cb-b32f-d7ade960eebb"/>
+    <recordManagerType typeId="42fe161f-a738-454f-85cf-b1913b1d8b60" valueTypeId="b7bcdcd3-8de2-4c63-b925-1370f2dd17ae"/>
+  </producedTypes>
+  <name>ВУ_ИсточникиЗатратСотрудников</name>
+  <synonym>
+    <key>ru</key>
+    <value>Источники затрат по сотрудникам (ВУ)</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <editType>InDialog</editType>
+  <defaultListForm>InformationRegister.ВУ_ИсточникиЗатратСотрудников.Form.ФормаСписка</defaultListForm>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Active</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>LineNumber</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Recorder</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Period</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <recordPresentation>
+    <key>ru</key>
+    <value>Источник затрат по сотруднику (ВУ)</value>
+  </recordPresentation>
+  <extendedRecordPresentation>
+    <key>ru</key>
+    <value>Источник затрат по сотруднику (ВУ)</value>
+  </extendedRecordPresentation>
+  <listPresentation>
+    <key>ru</key>
+    <value>Источники затрат по сотруднику (ВУ)</value>
+  </listPresentation>
+  <extendedListPresentation>
+    <key>ru</key>
+    <value>Источники затрат по сотруднику (ВУ)</value>
+  </extendedListPresentation>
+  <dimensions uuid="ca0ae387-cd64-4a12-9912-60a21f9a27f5">
+    <name>Сотрудники</name>
+    <synonym>
+      <key>ru</key>
+      <value>Сотрудники</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.ВУ_СотрудникиИНормы</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillFromFillingValue>true</fillFromFillingValue>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <master>true</master>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+  <dimensions uuid="d755e713-558f-461a-9816-f715870613cf">
+    <name>ИсточникЗатрат</name>
+    <synonym>
+      <key>ru</key>
+      <value>Источник затрат</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.ВУ_ИсточникиЗатрат</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+  <forms uuid="73e0a4a3-5270-4d49-b1e5-11c26bdf0e03">
+    <name>ФормаСписка</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма списка</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+</mdclass:InformationRegister>

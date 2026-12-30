@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonModule xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="4f323f47-1b82-4f05-9350-e86d6418364b">
+  <name>ВУ_ОборотыВызовСервера</name>
+  <synonym>
+    <key>ru</key>
+    <value>Обороты (вызов сервера)</value>
+  </synonym>
+  <server>true</server>
+  <serverCall>true</serverCall>
+</mdclass:CommonModule>

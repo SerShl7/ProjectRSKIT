@@ -1,0 +1,45 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN"><html><head><meta http-equiv="Content-Type" content="text/html; charset=utf-8"></meta><link rel="stylesheet" type="text/css" href="v8help://service_book/service_style"></link></head><body>
+<div><font size="2"><b><u>Инциденты</u></b></font></div>
+<div><br></div>
+<div><span style="font-size: small;">SHORTAGE - Недостаточное количество товаров в ячейке.</span></div>
+<div><font size="2">DEFECT - Товар ненадлежащего качества, </font><span style="font-size: small;">ячейка <u>блокируется</u>.</span></div>
+<div><font size="2">HARDWARE - Невыдача по технической причине.</font></div>
+<div><font size="2">MISLAYOUT - В ячейки находится другой товар, ячейка <u>блокируется</u>.</font></div><font size="2">
+<div><font size="2"><br></font></div>
+<div><font size="2">При регистрации инцидента, необходимо скорректировать количество, которое смог получить сотрудник (либо по его словам, либо по видеозаписи) и создать документ Выдача номенклатуры в ручном режиме. При количестве равном 0, документ </font>Выдача номенклатуры не создается.</div></font><font size="2">
+<div><font size="2"><br></font></div>
+<div><b><u>Синхронизации</u></b></div>
+<div><br></div>При Синхронизации создаются записи по выдачам сотрудникам расходного инструмента. Также создается документ Выдачи номенклатуры.
+
+</font>
+<div><font size="2"><br></font></div>
+<div><font size="2">Функционал <b>Формирование документов за период </b>предназначен для создания документов Внутреннее потребление.</font></div>
+<div><font size="2">За выбранный период отбираются записи по выдачам, документ Внутреннее потребление формируется по каждому сотруднику, количество по номенклатуре суммируется.</font></div>
+<div><font size="2">После Записи/Проведения документа Внутреннее потребление заполняется поле Документ</font></div>
+<div><font size="2"><br></font></div>
+<div><font size="2"><b><u>Заполнение полей:</u></b></font></div>
+<div><font size="2"><u><br></u></font></div>
+<div><font size="2"><b>Вкладка Основное</b></font></div>
+<div><font size="2">Организация - из записи по Вендинговому аппарату, Организация;</font></div>
+<div><font size="2">Дата - текущая дата сеанса;</font></div>
+<div><font size="2">Подразделение - из Регистра сведений "Кадровая история Сотрудников" по Физическому лицу на текущую дату сеанса, уволенный исключаются.</font></div>
+<div><font size="2">Хозяйственная операция - задается в разделе Вендинг Настройка внутреннее потребление (ВУ);</font></div>
+<div><font size="2">Склад - из записи по Вендинговому аппарату, Склад;</font></div><font size="2">
+</font>
+<div><font size="2">Статус - задается </font><span style="font-size: small;">в разделе Вендинг Настройка внутреннее потребление (ВУ)</span><span style="font-size: small;">;</span></div>
+<div><font size="2"><br></font></div>
+<div><b><font size="2">Вкладка Товары</font></b></div>
+<div><font size="2">Сотрудник - из записи, справочник Физические лица;</font></div>
+<div><font size="2">Номенклатура - из записи, справочник Номенклатура;</font></div>
+<div><font size="2">Количество - из записи, суммируется по номенклатуре;</font></div>
+<div><font size="2">Категория эксплуатации - задается </font><span style="font-size: small;">в разделе Вендинг Настройка внутреннее потребление (ВУ)</span><font size="2">;</font></div>
+<div><font size="2">Статья расходов -задается </font><span style="font-size: small;">в разделе Вендинг Настройка внутреннее потребление (ВУ)</span><font size="2">, зависит от выбранной Категории эксплуатации;</font></div>
+<div><font size="2">Аналитика - задается </font><span style="font-size: small;">в разделе Вендинг Настройка внутреннее потребление (ВУ)</span><font size="2">, зависит от выбранной Статьи расходов;</font></div><font size="2">
+
+</font>
+<div><font size="2"><br></font></div>
+<div><font size="2"><b>Вкладка Дополнительно</b></font></div>
+<div><font size="2">Ответственный - из записи по Вендинговому аппарату, МОЛ;</font></div>
+<div><font size="2">Виды цен - задается </font><span style="font-size: small;">в разделе Вендинг Настройка внутреннее потребление (ВУ)</span><font size="2">;</font></div>
+<div><font size="2">Потребление для деятельности - задается </font><span style="font-size: small;">в разделе Вендинг Настройка внутреннее потребление (ВУ)</span><font size="2">;</font></div>
+<div><br></div></body></html>

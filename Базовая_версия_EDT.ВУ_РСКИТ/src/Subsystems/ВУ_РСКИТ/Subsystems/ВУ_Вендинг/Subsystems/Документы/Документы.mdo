@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="4d0d88f4-8d2f-4aaa-9d47-3ff4f364a165">
+  <name>Документы</name>
+  <synonym>
+    <key>ru</key>
+    <value>Документы</value>
+  </synonym>
+  <includeHelpInContents>true</includeHelpInContents>
+  <includeInCommandInterface>true</includeInCommandInterface>
+  <content>Document.ВУ_ВыдачиНоменклатуры</content>
+  <content>Document.ВУ_ТранзакцииНоменклатуры</content>
+  <content>Document.ВнутреннееПотребление</content>
+  <content>AccumulationRegister.ВУ_ТранзакцииНоменклатуры</content>
+  <parentSubsystem>Subsystem.ВУ_РСКИТ.Subsystem.ВУ_Вендинг</parentSubsystem>
+</mdclass:Subsystem>

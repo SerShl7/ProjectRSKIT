@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:ScheduledJob xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="80eecd25-ccc9-433e-95f2-7e9bb1846bee">
+  <name>ВУ_ПроверкаСтатусаДокумента</name>
+  <synonym>
+    <key>ru</key>
+    <value>Проверка статуса документа</value>
+  </synonym>
+  <methodName>CommonModule.ВУ_ЭкспедицияВызовСервера.ПроверкаСтатусаДокумента</methodName>
+  <description>ПроверкаСтатусаДокумента</description>
+  <use>true</use>
+  <predefined>true</predefined>
+  <restartCountOnFailure>3</restartCountOnFailure>
+  <restartIntervalOnFailure>60</restartIntervalOnFailure>
+</mdclass:ScheduledJob>

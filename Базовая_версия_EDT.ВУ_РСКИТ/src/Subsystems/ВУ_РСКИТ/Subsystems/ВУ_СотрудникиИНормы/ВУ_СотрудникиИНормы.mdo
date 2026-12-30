@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="408fa6a8-72f7-4830-9d0c-beb9e8774414">
+  <name>ВУ_СотрудникиИНормы</name>
+  <synonym>
+    <key>ru</key>
+    <value>Сотрудники и нормы</value>
+  </synonym>
+  <includeHelpInContents>true</includeHelpInContents>
+  <includeInCommandInterface>true</includeInCommandInterface>
+  <picture xsi:type="core:PictureRef">
+    <picture>CommonPicture.ВУ_Персонал</picture>
+  </picture>
+  <content>Catalog.ФизическиеЛица</content>
+  <content>Catalog.ВУ_СотрудникиИНормы</content>
+  <content>Enum.ВУ_ПериодыНормы</content>
+  <content>InformationRegister.ВУ_ИндивидуальныеНормыСотрудников</content>
+  <content>InformationRegister.ВУ_ШаблоныНормСотрудников</content>
+  <content>Catalog.ВУ_ШаблоныНорм</content>
+  <content>Report.ВУ_ЛичнаяКарточкаСотрудника</content>
+  <content>Report.ВУ_ЛичнаяКарточкаСотрудникаДежурная</content>
+  <subsystems>ВУ_Персонал</subsystems>
+  <parentSubsystem>Subsystem.ВУ_РСКИТ</parentSubsystem>
+</mdclass:Subsystem>

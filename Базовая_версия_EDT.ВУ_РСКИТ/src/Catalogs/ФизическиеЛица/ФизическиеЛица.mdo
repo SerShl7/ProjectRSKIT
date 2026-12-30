@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="9a7f345e-16be-4ed0-aca2-bc96313c5fd3" extendedConfigurationObject="7f33a2d4-fd6e-4dae-8c0f-b7fb7d0ef9e9">
+  <producedTypes>
+    <objectType typeId="01aa4e97-7900-4c52-8f88-825820189bd1" valueTypeId="9a1ef4af-6bc7-4a70-81f3-fbf1c63a80de"/>
+    <refType typeId="52ec4157-f964-42ce-9a36-e3dabec3609a" valueTypeId="92bde276-11ad-41f8-aaf2-ce1a339be668"/>
+    <selectionType typeId="1df14572-7777-45ed-82ca-7dd8cd27abf9" valueTypeId="cdbb4eb5-6117-46a6-8b4d-28fe8fc10e6a"/>
+    <listType typeId="1031d8d9-da6f-4601-a11a-dd33945db044" valueTypeId="36b24283-cdb0-432b-9846-864517b9b491"/>
+    <managerType typeId="e4c98f45-84a0-4f65-ab28-c384c2570566" valueTypeId="0f43b83d-fedc-463a-b1f6-b7aba73740b6"/>
+  </producedTypes>
+  <name>ФизическиеЛица</name>
+  <synonym>
+    <key>ru</key>
+    <value>Физические лица</value>
+  </synonym>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:CatalogExtension">
+    <synonym>Extended</synonym>
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    <codeLength>Checked</codeLength>
+    <codeAllowedLength>Checked</codeAllowedLength>
+    <descriptionLength>Checked</descriptionLength>
+    <codeType>Checked</codeType>
+  </extension>
+  <codeLength>10</codeLength>
+  <descriptionLength>100</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+</mdclass:Catalog>

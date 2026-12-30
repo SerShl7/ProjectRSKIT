@@ -1,0 +1,248 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Document xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="b70d529a-1e60-46df-a7ea-c2942e34917d">
+  <producedTypes>
+    <objectType typeId="74048dce-d13e-43fe-bddc-f9ff1e4f2b82" valueTypeId="f7f20a10-715a-45ac-b358-221eb91b7c83"/>
+    <refType typeId="2198fd22-5c26-4a79-9731-2d302c53993b" valueTypeId="fcdc9d59-c657-4d09-ac27-660cd6fce8a1"/>
+    <selectionType typeId="5e5cd089-0ddb-46a2-87a8-e9ffe652ff14" valueTypeId="aa7883df-3a90-4c5d-99ea-ea04057ffbbb"/>
+    <listType typeId="d39f825e-db3b-40bd-a49c-a216db42b6bc" valueTypeId="bbd9732a-4aa7-41ec-ba39-6e87ca686c15"/>
+    <managerType typeId="fec45a6a-0d47-494a-a48b-e97c526d345f" valueTypeId="9666320e-4025-4061-a480-92a66814498b"/>
+  </producedTypes>
+  <name>ВУ_РучнойВводЭкспедиции</name>
+  <synonym>
+    <key>ru</key>
+    <value>Ручной ввод экспедиции (ВУ)</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Document.ВУ_РучнойВводЭкспедиции.StandardAttribute.Number</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <includeHelpInContents>true</includeHelpInContents>
+  <help>
+    <pages>
+      <lang>ru</lang>
+    </pages>
+  </help>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <numberType>String</numberType>
+  <numberLength>9</numberLength>
+  <numberAllowedLength>Variable</numberAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultObjectForm>Document.ВУ_РучнойВводЭкспедиции.Form.ФормаДокумента</defaultObjectForm>
+  <realTimePosting>Deny</realTimePosting>
+  <postInPrivilegedMode>true</postInPrivilegedMode>
+  <unpostInPrivilegedMode>true</unpostInPrivilegedMode>
+  <attributes uuid="af93b702-5fd1-4dd8-a37c-3c8b9e920db9">
+    <name>Склад</name>
+    <synonym>
+      <key>ru</key>
+      <value>Склад</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Склады</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="a7154ffa-132d-4edb-b6a6-136e40361239">
+    <name>ВендинговыйАппарат</name>
+    <synonym>
+      <key>ru</key>
+      <value>Вендинговый аппарат</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.ВУ_ВендинговыеАппараты</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="ab8890d8-529a-4dfb-959d-35aaa0d3192e">
+    <name>ИдентификаторДокументаНаСервереНаПополнение</name>
+    <synonym>
+      <key>ru</key>
+      <value>Идентификатор документа на сервере на пополнение</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>9</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="4e31a97d-ad6b-4923-a921-01ccce060583">
+    <name>СтатусНаПополнение</name>
+    <synonym>
+      <key>ru</key>
+      <value>Статус на пополнение</value>
+    </synonym>
+    <type>
+      <types>EnumRef.ВУ_СтатусЭкспедиции</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="631739ef-500f-4d8b-9e55-929aad6c38f3">
+    <name>ИдентификаторДокументаНаСервереНаИзъятие</name>
+    <synonym>
+      <key>ru</key>
+      <value>Идентификатор документа на сервере на изъятие</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>9</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="0322ed04-7c02-4351-a9b1-8de9b081a01c">
+    <name>СтатусНаИзъятие</name>
+    <synonym>
+      <key>ru</key>
+      <value>Статус на изъятие</value>
+    </synonym>
+    <type>
+      <types>EnumRef.ВУ_СтатусЭкспедиции</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <forms uuid="02104ac4-7298-436e-bef3-851ee95566cc">
+    <name>ФормаДокумента</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма документа</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <tabularSections uuid="0b567f19-2ad2-4227-ba9a-8037ac0678ac">
+    <producedTypes>
+      <objectType typeId="5dbae4a9-f9bf-4644-bd46-edd790efbdbe" valueTypeId="9bf23982-bc01-4360-846e-83eea18aa034"/>
+      <rowType typeId="7696e6be-e2fe-4a54-884c-cfab8c649353" valueTypeId="bb99b594-3196-4cee-9454-28343b4b4b18"/>
+    </producedTypes>
+    <name>Товары</name>
+    <synonym>
+      <key>ru</key>
+      <value>Товары</value>
+    </synonym>
+    <attributes uuid="491c8c4c-714b-43b2-930d-f88addc8d249">
+      <name>Номенклатура</name>
+      <synonym>
+        <key>ru</key>
+        <value>Номенклатура</value>
+      </synonym>
+      <type>
+        <types>CatalogRef.Номенклатура</types>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="6d94ed11-e3df-4381-991d-538dba43387c">
+      <name>Количество</name>
+      <synonym>
+        <key>ru</key>
+        <value>Количество</value>
+      </synonym>
+      <type>
+        <types>Number</types>
+        <numberQualifiers>
+          <precision>10</precision>
+        </numberQualifiers>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="9febb9f6-eeb5-4c38-9618-247b714ce2b2">
+      <name>ВКаталоге</name>
+      <synonym>
+        <key>ru</key>
+        <value>В каталоге</value>
+      </synonym>
+      <type>
+        <types>Boolean</types>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="e08bc89c-924c-42c6-9422-755bd2b61dba">
+      <name>ЗагруженноВАппарате</name>
+      <synonym>
+        <key>ru</key>
+        <value>Загруженно в аппарате</value>
+      </synonym>
+      <type>
+        <types>Number</types>
+        <numberQualifiers>
+          <precision>10</precision>
+        </numberQualifiers>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="50be772d-f813-4434-9a64-4b6999b071ac">
+      <name>НаПополнение</name>
+      <synonym>
+        <key>ru</key>
+        <value>На пополнение</value>
+      </synonym>
+      <type>
+        <types>Number</types>
+        <numberQualifiers>
+          <precision>10</precision>
+        </numberQualifiers>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="00d281ad-fccc-4388-8609-d62600184e7f">
+      <name>НаИзъятие</name>
+      <synonym>
+        <key>ru</key>
+        <value>На изъятие</value>
+      </synonym>
+      <type>
+        <types>Number</types>
+        <numberQualifiers>
+          <precision>10</precision>
+        </numberQualifiers>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+  </tabularSections>
+</mdclass:Document>

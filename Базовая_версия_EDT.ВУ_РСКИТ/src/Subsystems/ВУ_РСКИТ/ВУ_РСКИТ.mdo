@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="3a30ace9-5358-42b9-8a4f-f428e2d6600d">
+  <name>ВУ_РСКИТ</name>
+  <synonym>
+    <key>ru</key>
+    <value>Вендинговый учет</value>
+  </synonym>
+  <includeHelpInContents>true</includeHelpInContents>
+  <includeInCommandInterface>true</includeInCommandInterface>
+  <picture xsi:type="core:PictureRef">
+    <picture>CommonPicture.ВУ_РСКИТм</picture>
+  </picture>
+  <content>Role.ВУ_ПолныеПрава</content>
+  <content>CommonModule.ВУ_ОбщийМодульВызовСервера</content>
+  <content>ScheduledJob.ВУ_ЗапросВыдачиВозвраты</content>
+  <content>ScheduledJob.ВУ_ЗапросВыдачи</content>
+  <content>CommonModule.ВУ_ЭкспедицияВызовСервера</content>
+  <content>CommonModule.ВУ_ЗапросыВызовСервера</content>
+  <content>Constant.ВУ_АдресСервераРСКИТ</content>
+  <content>CommonPicture.ВУ_Выгрузить</content>
+  <content>CommonPicture.ВУ_ЗаполнитьНаОсновании</content>
+  <content>CommonPicture.ВУ_Запрос</content>
+  <content>CommonPicture.ВУ_ИнтегрируемаяПодсистема</content>
+  <content>CommonPicture.ВУ_ОбменДанными</content>
+  <content>CommonPicture.ВУ_Персонал</content>
+  <content>CommonPicture.ВУ_ПерсоналУволенные</content>
+  <content>CommonPicture.ВУ_Подсистема</content>
+  <content>CommonPicture.ВУ_РСКИТ</content>
+  <content>CommonPicture.ВУ_ТоварныеЗапасы</content>
+  <content>CommonPicture.ВУ_ТМЦ</content>
+  <content>Constant.ВУ_ПортСервераРСКИТ</content>
+  <content>CommonPicture.ВУ_РСКИТм</content>
+  <content>Constant.ВУ_ПунктНормы</content>
+  <subsystems>ВУ_СкладыИАппараты</subsystems>
+  <subsystems>ВУ_Каталог</subsystems>
+  <subsystems>ВУ_СотрудникиИНормы</subsystems>
+  <subsystems>ВУ_ИсточникиЗатрат</subsystems>
+  <subsystems>ВУ_Экспедиция</subsystems>
+  <subsystems>ВУ_Вендинг</subsystems>
+</mdclass:Subsystem>

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Report xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="7be94ec6-a8c1-4a13-855f-8d81718d484a">
+  <producedTypes>
+    <objectType typeId="67e53516-cd2e-41ab-8cbc-9e4a319477ec" valueTypeId="37fd5a8f-78a2-45e3-84ec-5ebaccc712af"/>
+    <managerType typeId="05fbc705-8d15-4778-a462-0f8cf7440881" valueTypeId="4abacce2-c76d-49cb-b572-827ba6b64e93"/>
+  </producedTypes>
+  <name>ВУ_РаскладкаВАппарате</name>
+  <synonym>
+    <key>ru</key>
+    <value>Раскладка в аппарате (ВУ)</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <mainDataCompositionSchema>Report.ВУ_РаскладкаВАппарате.Template.ОсновнаяСхемаКомпоновкиДанных</mainDataCompositionSchema>
+  <templates uuid="6d52f0a3-8521-476b-9529-bca8b9f49edd">
+    <name>ОсновнаяСхемаКомпоновкиДанных</name>
+    <synonym>
+      <key>ru</key>
+      <value>Основная схема компоновки данных</value>
+    </synonym>
+    <templateType>DataCompositionSchema</templateType>
+  </templates>
+  <templates uuid="e1bb324a-b20c-4cfa-ac23-7684b6f61b4c">
+    <name>Макет</name>
+    <synonym>
+      <key>ru</key>
+      <value>Макет</value>
+    </synonym>
+    <templateType>DataCompositionSchema</templateType>
+  </templates>
+</mdclass:Report>

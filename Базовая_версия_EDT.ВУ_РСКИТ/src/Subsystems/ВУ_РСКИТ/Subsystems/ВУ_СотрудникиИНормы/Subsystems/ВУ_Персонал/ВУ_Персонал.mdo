@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="062c2521-1a79-4483-b497-ffa12cd8f4d5">
+  <name>ВУ_Персонал</name>
+  <synonym>
+    <key>ru</key>
+    <value>Персонал</value>
+  </synonym>
+  <includeHelpInContents>true</includeHelpInContents>
+  <includeInCommandInterface>true</includeInCommandInterface>
+  <content>Catalog.ВУ_Роли</content>
+  <content>InformationRegister.ВУ_ТехническийПерсонал</content>
+  <parentSubsystem>Subsystem.ВУ_РСКИТ.Subsystem.ВУ_СотрудникиИНормы</parentSubsystem>
+</mdclass:Subsystem>

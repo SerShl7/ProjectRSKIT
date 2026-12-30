@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Document xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="7cb4840d-7f6d-4a29-a6d8-dffa5f6cd923" extendedConfigurationObject="ff7d2bce-13f6-41b5-a7cf-72cbbd5c7227">
+  <producedTypes>
+    <objectType typeId="4302efb5-982a-4970-acba-f684db52e8b7" valueTypeId="88214f85-d850-49e4-b8a4-c1e5ff074dff"/>
+    <refType typeId="04a7e294-7446-4a69-a860-c054ec9fdfab" valueTypeId="abb78130-ef3a-49db-9d9b-3fb2393740bb"/>
+    <selectionType typeId="978e3d90-f6ea-42c7-bc47-c23c36c00931" valueTypeId="4cf17cae-d8e6-49b3-a1ff-5fe85f967669"/>
+    <listType typeId="3b91bc66-49d3-4843-bc60-6aacfd9740cd" valueTypeId="0193d4dc-bcd2-4e01-8d43-74458705b4b0"/>
+    <managerType typeId="a68b92b2-6b8f-4d2b-934c-5bf55b008a81" valueTypeId="d55068b7-a44a-4f73-ac9e-4e0e6c475c47"/>
+  </producedTypes>
+  <name>ВнутреннееПотребление</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:DocumentExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+</mdclass:Document>

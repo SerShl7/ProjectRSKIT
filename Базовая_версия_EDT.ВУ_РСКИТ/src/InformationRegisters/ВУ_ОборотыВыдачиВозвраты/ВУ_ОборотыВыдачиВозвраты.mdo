@@ -1,0 +1,224 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="141bfdf1-8540-42ea-ad86-c417f6cbd078">
+  <producedTypes>
+    <selectionType typeId="f12f4de9-dfcf-4f23-90d2-0ad8a4b63895" valueTypeId="2f32f55f-fcaa-4964-b78c-ed90d5ee3257"/>
+    <listType typeId="222ab2d5-d35e-4c81-9d25-c26e67f78a8a" valueTypeId="9e5caec8-3967-4b4f-af9b-f7f91b437f92"/>
+    <managerType typeId="0a0c6259-7521-4114-a9f5-c7a8ea110357" valueTypeId="3d64496d-724b-4400-827b-5bc68ab17fbe"/>
+    <recordSetType typeId="efb70928-9b66-41ae-8a7a-8afbc403ea13" valueTypeId="4691fdc8-a31c-4926-b743-0c4bd44a35ba"/>
+    <recordKeyType typeId="878b8527-90ec-46e2-97de-d0428e4a2d43" valueTypeId="abcb53a6-7af2-440f-b453-a9906c337085"/>
+    <recordType typeId="82fb3139-75a7-430c-a94b-bd2e6c411adf" valueTypeId="2db2a759-3e9c-4a72-83c6-8a9c2c5b7691"/>
+    <recordManagerType typeId="b2d869b9-d2b6-40fd-9a6c-63b407a90966" valueTypeId="827e5c5d-6323-4ab6-8448-e063f9c1d831"/>
+  </producedTypes>
+  <name>ВУ_ОборотыВыдачиВозвраты</name>
+  <synonym>
+    <key>ru</key>
+    <value>Обороты выдачи/возвраты (ВУ)</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <editType>InDialog</editType>
+  <defaultListForm>InformationRegister.ВУ_ОборотыВыдачиВозвраты.Form.ФормаСписка</defaultListForm>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <resources uuid="f5a9b312-503d-468b-a136-39331b3af8d2">
+    <name>Количество</name>
+    <synonym>
+      <key>ru</key>
+      <value>Количество</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>10</precision>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <attributes uuid="115d352c-8723-445a-832d-a35d31d57f5f">
+    <name>ВремяВыдачи</name>
+    <synonym>
+      <key>ru</key>
+      <value>Время выдачи</value>
+    </synonym>
+    <type>
+      <types>Date</types>
+      <dateQualifiers/>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <attributes uuid="dabcdb72-756d-486d-933c-69899702b10a">
+    <name>ВремяВозврата</name>
+    <synonym>
+      <key>ru</key>
+      <value>Время возврата</value>
+    </synonym>
+    <type>
+      <types>Date</types>
+      <dateQualifiers/>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <dimensions uuid="a300326a-6e07-4ed0-8fe3-3d372a14925b">
+    <name>Идентификатор</name>
+    <synonym>
+      <key>ru</key>
+      <value>Идентификатор</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>10</precision>
+      </numberQualifiers>
+    </type>
+    <toolTip>
+      <key>ru</key>
+      <value>Идентификатор записи оборота ТМЦ</value>
+    </toolTip>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+  <dimensions uuid="4e8f8566-b915-44ea-8732-21511984a771">
+    <name>ИдентификаторВозврат</name>
+    <synonym>
+      <key>ru</key>
+      <value>Идентификатор возврата</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>10</precision>
+      </numberQualifiers>
+    </type>
+    <toolTip>
+      <key>ru</key>
+      <value>Идентификатор транзакции возврата ТМЦ</value>
+    </toolTip>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+  <dimensions uuid="b3c1c87c-a595-43e1-8b89-0e5ca4addc67">
+    <name>ИдентификаторВыдача</name>
+    <synonym>
+      <key>ru</key>
+      <value>Идентификатор выдачи</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>10</precision>
+      </numberQualifiers>
+    </type>
+    <toolTip>
+      <key>ru</key>
+      <value>Идентификатор транзакции возврата ТМЦ</value>
+    </toolTip>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+  <dimensions uuid="8cbcb41d-91e0-415e-a6d6-814dc04ada0a">
+    <name>ВендинговыйАппаратВыдача</name>
+    <synonym>
+      <key>ru</key>
+      <value>Вендинговый аппарат выдачи</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.ВУ_ВендинговыеАппараты</types>
+    </type>
+    <toolTip>
+      <key>ru</key>
+      <value>Вендинговый аппарат, где сотрудник взял ТМЦ</value>
+    </toolTip>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+  <dimensions uuid="bd63dfbc-a770-44fd-8a96-b985b3ba1323">
+    <name>ВендинговыйАппаратВозврат</name>
+    <synonym>
+      <key>ru</key>
+      <value>Вендинговый аппарат возврата</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.ВУ_ВендинговыеАппараты</types>
+    </type>
+    <toolTip>
+      <key>ru</key>
+      <value> Вендинговый аппарат, куда сотрудник вернул ТМЦ</value>
+    </toolTip>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+  <dimensions uuid="4fd0aa9f-4ad3-44e0-9068-e4a60b2d4e20">
+    <name>ТабельныйНомер</name>
+    <synonym>
+      <key>ru</key>
+      <value>Табельный номер</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>15</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:StringValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+  <dimensions uuid="31433b21-8eab-4478-854e-c724f022d7b8">
+    <name>Номенклатура</name>
+    <synonym>
+      <key>ru</key>
+      <value>Номенклатура</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Номенклатура</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+  <forms uuid="e8794039-dc36-4cff-9a7a-6514d5384a47">
+    <name>ФормаСписка</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма списка</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+</mdclass:InformationRegister>

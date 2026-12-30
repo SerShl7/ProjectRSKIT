@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="f90cd837-bc72-49aa-9c0c-b32b60b22ef1">
+  <producedTypes>
+    <refType typeId="4209303f-1b48-4616-9371-bb982aa33616" valueTypeId="3d310a2a-94ba-4199-b44a-75cad2a18858"/>
+    <listType typeId="7ddcdaa3-029c-4313-a627-00a86b519039" valueTypeId="0a369ba1-0191-4fad-99ad-2876112f57ca"/>
+    <managerType typeId="c1be7ac0-7886-4861-8ed7-556ca3b46034" valueTypeId="a187396a-7c9a-4799-9b5c-77c644df6189"/>
+  </producedTypes>
+  <name>ВУ_ТипЭкспедиции</name>
+  <synonym>
+    <key>ru</key>
+    <value>Тип экспедиции</value>
+  </synonym>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Order</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Ref</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="c3b4c479-0eb9-4cee-b4f8-d10c18322ddc">
+    <name>INCOME</name>
+    <synonym>
+      <key>ru</key>
+      <value>INCOME</value>
+    </synonym>
+    <comment>Пополнение</comment>
+  </enumValues>
+  <enumValues uuid="f93827bf-c286-4914-94b1-46a426281e3a">
+    <name>OUTGO</name>
+    <synonym>
+      <key>ru</key>
+      <value>OUTGO</value>
+    </synonym>
+    <comment>Изъятие</comment>
+  </enumValues>
+</mdclass:Enum>

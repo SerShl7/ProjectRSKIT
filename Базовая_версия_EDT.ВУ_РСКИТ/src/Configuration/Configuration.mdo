@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Configuration xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="fe3a3690-a26c-496c-ae7f-c7a863e56c55">
+  <name>ВУ_РСКИТ</name>
+  <synonym>
+    <key>ru</key>
+    <value>Вендинговый учет РСКИТ</value>
+  </synonym>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:ConfigurationExtension">
+    <defaultRunMode>Checked</defaultRunMode>
+    <usePurposes>Checked</usePurposes>
+    <managedApplicationModule>Extended</managedApplicationModule>
+    <sessionModule>Extended</sessionModule>
+    <commandInterface>Extended</commandInterface>
+    <mainSectionCommandInterface>Extended</mainSectionCommandInterface>
+    <defaultLanguage>Checked</defaultLanguage>
+    <modalityUseMode>Checked</modalityUseMode>
+  </extension>
+  <containedObjects classId="9cd510cd-abfc-11d4-9434-004095e12fc7" objectId="5c0eb2e6-dda4-42e0-90b8-efc3e2caae9d"/>
+  <containedObjects classId="9fcd25a0-4822-11d4-9414-008048da11f9" objectId="ed9597a7-0b9e-47cc-9101-d7af028165dc"/>
+  <containedObjects classId="e3687481-0a87-462c-a166-9f34594f9bba" objectId="dc4ad05e-32e9-4aa5-a703-2e1d64df7563"/>
+  <containedObjects classId="9de14907-ec23-4a07-96f0-85521cb6b53b" objectId="08d2939e-1a5c-4c01-97a7-e6de560d2faf"/>
+  <containedObjects classId="51f2d5d8-ea4d-4064-8892-82951750031e" objectId="1415a0a1-2f0e-4d56-9b69-a8e5b5a3f1c7"/>
+  <containedObjects classId="e68182ea-4237-4383-967f-90c1e3370bc7" objectId="af049629-a0b1-4d06-8afc-69a73ae0ab0c"/>
+  <containedObjects classId="fb282519-d103-4dd3-bc12-cb271d631dfc" objectId="2aa6c0e1-5b28-42a8-9bee-43c34364599d"/>
+  <keepMappingToExtendedConfigurationObjectsByIDs>true</keepMappingToExtendedConfigurationObjectsByIDs>
+  <namePrefix>ВУ_</namePrefix>
+  <configurationExtensionCompatibilityMode>8.3.21</configurationExtensionCompatibilityMode>
+  <configurationExtensionPurpose>Customization</configurationExtensionPurpose>
+  <defaultRunMode>ManagedApplication</defaultRunMode>
+  <usePurposes>PersonalComputer</usePurposes>
+  <scriptVariant>Russian</scriptVariant>
+  <vendor>РСКИТ</vendor>
+  <version>1.0.43</version>
+  <defaultLanguage>Language.Русский</defaultLanguage>
+  <modalityUseMode>UseWithWarnings</modalityUseMode>
+  <languages uuid="3e121569-bca2-4ea5-93f3-7761905dd184" extendedConfigurationObject="7e96b297-e8c3-42a2-9f8f-a0a164a192f8">
+    <name>Русский</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:LanguageExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <languageCode>Checked</languageCode>
+    </extension>
+    <languageCode>ru</languageCode>
+  </languages>
+  <subsystems>Subsystem.ВУ_РСКИТ</subsystems>
+  <commonPictures>CommonPicture.ВУ_Выгрузить</commonPictures>
+  <commonPictures>CommonPicture.ВУ_ЗаполнитьНаОсновании</commonPictures>
+  <commonPictures>CommonPicture.ВУ_Запрос</commonPictures>
+  <commonPictures>CommonPicture.ВУ_ИнтегрируемаяПодсистема</commonPictures>
+  <commonPictures>CommonPicture.ВУ_ОбменДанными</commonPictures>
+  <commonPictures>CommonPicture.ВУ_Персонал</commonPictures>
+  <commonPictures>CommonPicture.ВУ_ПерсоналУволенные</commonPictures>
+  <commonPictures>CommonPicture.ВУ_Подсистема</commonPictures>
+  <commonPictures>CommonPicture.ВУ_РСКИТ</commonPictures>
+  <commonPictures>CommonPicture.ВУ_ТМЦ</commonPictures>
+  <commonPictures>CommonPicture.ВУ_ТоварныеЗапасы</commonPictures>
+  <commonPictures>CommonPicture.ВУ_РСКИТм</commonPictures>
+  <sessionParameters>SessionParameter.ТекущийПользователь</sessionParameters>
+  <roles>Role.ВУ_ПолныеПрава</roles>
+  <commonModules>CommonModule.ВУ_ВыдачиВызовСервера</commonModules>
+  <commonModules>CommonModule.ВУ_ТранзакцииВызовСервера</commonModules>
+  <commonModules>CommonModule.ВУ_ОборотыВызовСервера</commonModules>
+  <commonModules>CommonModule.ВУ_ЗапросыВызовСервера</commonModules>
+  <commonModules>CommonModule.ВУ_ОбщийМодульВызовСервера</commonModules>
+  <commonModules>CommonModule.ВУ_ЭкспедицияВызовСервера</commonModules>
+  <commonModules>CommonModule.Пользователи</commonModules>
+  <scheduledJobs>ScheduledJob.ВУ_ЗапросВыдачиВозвраты</scheduledJobs>
+  <scheduledJobs>ScheduledJob.ВУ_ЗапросВыдачи</scheduledJobs>
+  <scheduledJobs>ScheduledJob.ВУ_ПроверкаСтатусаДокумента</scheduledJobs>
+  <scheduledJobs>ScheduledJob.ВУ_ЗапросОборотов</scheduledJobs>
+  <constants>Constant.ВУ_АдресСервераРСКИТ</constants>
+  <constants>Constant.ВУ_ПортСервераРСКИТ</constants>
+  <constants>Constant.ВУ_ИдентификаторНоменклатуры</constants>
+  <constants>Constant.ВУ_КатегорияСИЗ</constants>
+  <constants>Constant.ВУ_ПунктНормы</constants>
+  <constants>Constant.ВУ_ТипИсточникаЗатратДежурныхСИЗ</constants>
+  <commonForms>CommonForm.ВУ_ФормаКонстантРСКИТ</commonForms>
+  <commonForms>CommonForm.ВУ_ФормаПунктНормы</commonForms>
+  <catalogs>Catalog.ВУ_ВендинговыеАппараты</catalogs>
+  <catalogs>Catalog.ВУ_Роли</catalogs>
+  <catalogs>Catalog.ВУ_СотрудникиИНормы</catalogs>
+  <catalogs>Catalog.ВУ_СтруктураКаталога</catalogs>
+  <catalogs>Catalog.ВУ_ШаблоныНорм</catalogs>
+  <catalogs>Catalog.ВУ_ИсточникиЗатрат</catalogs>
+  <catalogs>Catalog.ВУ_ТипыИсточниковЗатрат</catalogs>
+  <catalogs>Catalog.ВидыЦен</catalogs>
+  <catalogs>Catalog.КатегорииЭксплуатации</catalogs>
+  <catalogs>Catalog.Номенклатура</catalogs>
+  <catalogs>Catalog.Организации</catalogs>
+  <catalogs>Catalog.Пользователи</catalogs>
+  <catalogs>Catalog.Склады</catalogs>
+  <catalogs>Catalog.СтруктураПредприятия</catalogs>
+  <catalogs>Catalog.ФизическиеЛица</catalogs>
+  <documents>Document.ВнутреннееПотребление</documents>
+  <documents>Document.ВУ_ВыдачиНоменклатуры</documents>
+  <documents>Document.ВУ_ТранзакцииНоменклатуры</documents>
+  <documents>Document.ПеремещениеТоваров</documents>
+  <documents>Document.ВУ_РучнойВводЭкспедиции</documents>
+  <enums>Enum.ВУ_ПериодыНормы</enums>
+  <enums>Enum.ВУ_СтатусЭкспедиции</enums>
+  <enums>Enum.ВУ_ТипЭкспедиции</enums>
+  <enums>Enum.ВУ_ТипТранзакции</enums>
+  <enums>Enum.ХозяйственныеОперации</enums>
+  <enums>Enum.СтатусыВнутреннихПотреблений</enums>
+  <enums>Enum.ТипыНалогообложенияНДС</enums>
+  <reports>Report.ВУ_ЛичнаяКарточкаСотрудника</reports>
+  <reports>Report.ВУ_ЛичнаяКарточкаСотрудникаДежурная</reports>
+  <reports>Report.ВУ_ДинамикаВыдачиНоменклатуры</reports>
+  <reports>Report.ВУ_РаскладкаВАппарате</reports>
+  <reports>Report.ВУ_РаскладкаВЯчейках</reports>
+  <reports>Report.ВУ_Экспедиция</reports>
+  <reports>Report.ВУ_АналитикаПоАппаратам</reports>
+  <reports>Report.ВУ_АналитикаПоВыдачам</reports>
+  <reports>Report.ВУ_Аналитика</reports>
+  <dataProcessors>DataProcessor.КонсольЗапросов</dataProcessors>
+  <informationRegisters>InformationRegister.ВУ_Выдачи</informationRegisters>
+  <informationRegisters>InformationRegister.ВУ_ТранзакцииВыдачиВозвраты</informationRegisters>
+  <informationRegisters>InformationRegister.ВУ_ОборотыВыдачиВозвраты</informationRegisters>
+  <informationRegisters>InformationRegister.ВУ_ЗаявкиНаЭкспедицию</informationRegisters>
+  <informationRegisters>InformationRegister.ВУ_ИндивидуальныеНормыСотрудников</informationRegisters>
+  <informationRegisters>InformationRegister.ВУ_ИсточникиЗатратСотрудников</informationRegisters>
+  <informationRegisters>InformationRegister.ВУ_КаталогНоменклатуры</informationRegisters>
+  <informationRegisters>InformationRegister.ВУ_РаскладкаВАппарате</informationRegisters>
+  <informationRegisters>InformationRegister.ВУ_РаскладкаВЯчейках</informationRegisters>
+  <informationRegisters>InformationRegister.ВУ_ТехническийПерсонал</informationRegisters>
+  <informationRegisters>InformationRegister.ВУ_ШаблоныНормСотрудников</informationRegisters>
+  <informationRegisters>InformationRegister.ВУ_НастройкаВнутреннееПотребление</informationRegisters>
+  <informationRegisters>InformationRegister.ШтрихкодыНоменклатуры</informationRegisters>
+  <accumulationRegisters>AccumulationRegister.ВУ_ВыдачиНоменклатуры</accumulationRegisters>
+  <accumulationRegisters>AccumulationRegister.ВУ_ТранзакцииНоменклатуры</accumulationRegisters>
+</mdclass:Configuration>

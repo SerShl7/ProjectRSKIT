@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="d8bdb507-ae85-4c79-92d2-57c82d9ba8af" extendedConfigurationObject="3e40fee4-440d-4555-8c78-9b57b400dd4b">
+  <producedTypes>
+    <selectionType typeId="e2d126e3-fa8d-45e5-9e35-8a784d6c4882" valueTypeId="96b6235e-27ca-41fc-837c-f151cbab9714"/>
+    <listType typeId="cfc184f6-f58a-4d62-9e8f-8c80482509d3" valueTypeId="d9511306-a765-4e65-9654-06c5e5d03f30"/>
+    <managerType typeId="bc8ef85b-90e8-42a6-8532-1122e40a005d" valueTypeId="73c14c03-19b1-4800-b593-80f1d71a1701"/>
+    <recordSetType typeId="f0d4b069-b896-4e93-bf0f-681c1fff2628" valueTypeId="7fc1a0f6-d834-4ab6-bece-da49270280b0"/>
+    <recordKeyType typeId="4693363d-2af4-48a3-9408-4c041d5d576d" valueTypeId="fb629936-fe05-4803-aec2-dcbbeeccf60c"/>
+    <recordType typeId="0c77d1e3-5e22-41e0-a387-616218ce2384" valueTypeId="48127eb8-e903-4a92-97fa-f90d63c27611"/>
+    <recordManagerType typeId="00cf1c32-9ac3-4fcd-88a0-93d28770dd3e" valueTypeId="e399f8c2-7526-4ddd-94d9-4f0f65b236be"/>
+  </producedTypes>
+  <name>ШтрихкодыНоменклатуры</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:InformationRegisterExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    <informationRegisterPeriodicity>Checked</informationRegisterPeriodicity>
+    <writeMode>Checked</writeMode>
+  </extension>
+</mdclass:InformationRegister>

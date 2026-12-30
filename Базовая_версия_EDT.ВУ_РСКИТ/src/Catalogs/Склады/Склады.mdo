@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="11fa7930-6003-4272-bae5-bc6bd28a2a3a" extendedConfigurationObject="f542c463-0f11-4719-a5c6-d218e01512d6">
+  <producedTypes>
+    <objectType typeId="32cc3a29-7cab-4c7c-9fc0-20e612a98c17" valueTypeId="c1841603-325d-4837-bf25-de75ed12bccf"/>
+    <refType typeId="712c2f6d-086b-421d-9489-7279b9cc89a7" valueTypeId="55ced396-6a9b-4fdf-9416-1a4756acb531"/>
+    <selectionType typeId="ed9a6f2d-0a92-434a-b2cc-1aa755b4b774" valueTypeId="c4cfb6a0-c7a3-4f05-bc3d-ccf168b8d3f3"/>
+    <listType typeId="8774ed0e-77f6-47a4-85a9-1431e19afefc" valueTypeId="5547bba5-0f00-4a2c-970d-5fff5571c8ac"/>
+    <managerType typeId="2e1ede57-8d31-49db-a5d1-219e7afd73fc" valueTypeId="e584e55f-6ff4-4b8a-830a-7e2ba7a44893"/>
+  </producedTypes>
+  <name>Склады</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:CatalogExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    <codeLength>Checked</codeLength>
+    <codeAllowedLength>Checked</codeAllowedLength>
+    <codeType>Checked</codeType>
+  </extension>
+  <codeType>String</codeType>
+</mdclass:Catalog>

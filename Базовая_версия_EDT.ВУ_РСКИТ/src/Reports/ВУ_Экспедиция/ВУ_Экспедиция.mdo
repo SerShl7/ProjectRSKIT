@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Report xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="c23032e6-e22c-41f6-a9e0-3ce490b4b29c">
+  <producedTypes>
+    <objectType typeId="bf6b1581-2429-4fc0-97b6-4de9e80963ed" valueTypeId="a5617ca7-fcd3-4bbb-94b6-7ba1e32cbea7"/>
+    <managerType typeId="7615b0d3-b969-46de-a098-79335ba9a6dd" valueTypeId="3dcdb747-b280-440e-afab-ea0b35de9cf5"/>
+  </producedTypes>
+  <name>ВУ_Экспедиция</name>
+  <synonym>
+    <key>ru</key>
+    <value>Экспедиция (ВУ)</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <mainDataCompositionSchema>Report.ВУ_Экспедиция.Template.ОсновнаяСхемаКомпоновкиДанных</mainDataCompositionSchema>
+  <templates uuid="0226ad74-8a77-4b9f-8c14-134010fd8410">
+    <name>ОсновнаяСхемаКомпоновкиДанных</name>
+    <synonym>
+      <key>ru</key>
+      <value>Основная схема компоновки данных</value>
+    </synonym>
+    <templateType>DataCompositionSchema</templateType>
+  </templates>
+</mdclass:Report>

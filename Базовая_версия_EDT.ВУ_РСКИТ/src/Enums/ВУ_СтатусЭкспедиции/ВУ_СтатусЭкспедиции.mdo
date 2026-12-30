@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="ac001d6e-a7be-4242-a910-56b05aae499c">
+  <producedTypes>
+    <refType typeId="2bacd6ad-1b52-4023-896c-5dbe9ea70e7f" valueTypeId="0ac07c2e-f930-4054-b158-1c12965d3c3b"/>
+    <listType typeId="62dffbab-f8f2-47a9-b861-1813c95ccb3f" valueTypeId="dcff60f7-454b-4af3-a240-b130eb82c64e"/>
+    <managerType typeId="9f8210fb-dfc8-4e5c-832b-5d1c55b3a04f" valueTypeId="da80b3a7-ced1-4789-a300-21673278e289"/>
+  </producedTypes>
+  <name>ВУ_СтатусЭкспедиции</name>
+  <synonym>
+    <key>ru</key>
+    <value>Статус экспедиции</value>
+  </synonym>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Order</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Ref</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="0826ee4a-c9ce-4335-8000-1df3ebc503ff">
+    <name>NEW</name>
+    <synonym>
+      <key>ru</key>
+      <value>NEW</value>
+    </synonym>
+    <comment>не обработан</comment>
+  </enumValues>
+  <enumValues uuid="84c5befa-1c5a-45f8-8b64-0e6f2ada0fef">
+    <name>DONE</name>
+    <synonym>
+      <key>ru</key>
+      <value>DONE</value>
+    </synonym>
+    <comment>проведен на аппарате</comment>
+  </enumValues>
+  <enumValues uuid="3655c963-a250-4326-bd55-c6b2e549c6e0">
+    <name>DELETED</name>
+    <synonym>
+      <key>ru</key>
+      <value>DELETED</value>
+    </synonym>
+    <comment>отменен</comment>
+  </enumValues>
+</mdclass:Enum>

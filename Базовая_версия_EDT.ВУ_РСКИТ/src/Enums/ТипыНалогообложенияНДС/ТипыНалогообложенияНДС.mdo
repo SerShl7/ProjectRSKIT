@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="9f9c9454-7118-4a25-9a20-34708e6510d7" extendedConfigurationObject="2fc17fe7-6252-453f-8502-1df29964dc8a">
+  <producedTypes>
+    <refType typeId="e9f3b804-fd3a-4299-b404-6750ed68f52f" valueTypeId="3dd699b8-f71a-4be4-9a9d-883eb89ca2df"/>
+    <listType typeId="2cf9c441-d146-484d-9775-287b6256571d" valueTypeId="d8623789-69fa-4238-8d77-979ae9c48bcb"/>
+    <managerType typeId="74c75221-a79e-4d02-83e1-d3b0c6dbe116" valueTypeId="a0bdf7be-a72e-4263-8fd7-c019d6f3f325"/>
+  </producedTypes>
+  <name>ТипыНалогообложенияНДС</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:EnumExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+</mdclass:Enum>

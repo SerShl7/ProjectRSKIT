@@ -1,0 +1,22 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN"><html><head><meta http-equiv="Content-Type" content="text/html; charset=utf-8"></meta><link rel="stylesheet" type="text/css" href="v8help://service_book/service_style"></link></head><body>
+
+
+<div><br></div>
+<div>1) Создать документ Перемещение товаров.</div>
+<div>2) <b>Пополнение</b>. Выбор из списка документа Перемещение товаров.</div>
+<div>3) При успешном создании документов на стороне сервера вендинга создаются записи по каждой номенклатуре. Присваивается статус <b>NEW</b>.</div><blockquote style="margin: 0 0 0 40px; border: none; padding: 0px;">
+<div>- Создается документ Оприходывать на распределительный склад (в движениях не отображается пока не подтвердится загрузка или не удалиться).</div>
+<div>- Создается документ Пополнить склад аппарата с распределительного склада. Статус: Не исполнен.</div></blockquote>
+<div>4) Загрузка в Аппарат. Подтверждение загрузки.</div><blockquote style="margin: 0 0 0 40px; border: none; padding: 0px;">
+<div>- документ Пополнить склад аппарата с распределительного склада. Статус: Исполнен.</div>
+<div>- документ Оприходывать на распределительный склад. Статус: Исполнен. </div></blockquote>
+<div>5) <b>Запрос статуса</b>. При подтвержденной загрузки статус <b>DONE</b>. Заполняются поля: </div><blockquote style="margin: 0 0 0 40px; border: none; padding: 0px;">
+<div>- Загружено\Изъято (количество которое было фактически загружено экспедитором, может отличаться).</div>
+<div>- Время раскладки.</div>
+<div>- Ответственный. Предварительно необходимо заполнить Технический персонал (ВУ).</div>
+<div><br></div>
+<div>В случаи <b>Отменить документ на сервере </b>на стороне сервера вендинга:</div></blockquote><blockquote style="margin: 0 0 0 40px; border: none; padding: 0px;"><blockquote style="margin: 0 0 0 40px; border: none; padding: 0px;">
+<div>- Удаляется документ Пополнить склад аппарата с распределительного склада.</div>
+<div>- Документ Оприходывать на распределительный склад. Статус: Исполнен. </div>
+<div>- Списание с распределительного склада.</div></blockquote></blockquote><blockquote style="margin: 0 0 0 40px; border: none; padding: 0px;">
+<div><br></div></blockquote></body></html>

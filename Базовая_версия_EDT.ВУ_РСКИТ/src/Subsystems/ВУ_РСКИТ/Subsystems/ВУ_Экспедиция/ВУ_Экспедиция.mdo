@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="15860815-f6c9-4338-938c-2b5464b24c35">
+  <name>ВУ_Экспедиция</name>
+  <synonym>
+    <key>ru</key>
+    <value>Экспедиция</value>
+  </synonym>
+  <includeHelpInContents>true</includeHelpInContents>
+  <includeInCommandInterface>true</includeInCommandInterface>
+  <content>Document.ПеремещениеТоваров</content>
+  <content>InformationRegister.ВУ_ЗаявкиНаЭкспедицию</content>
+  <content>Enum.ВУ_ТипЭкспедиции</content>
+  <content>Enum.ВУ_СтатусЭкспедиции</content>
+  <content>Report.ВУ_Экспедиция</content>
+  <content>Document.ВУ_РучнойВводЭкспедиции</content>
+  <parentSubsystem>Subsystem.ВУ_РСКИТ</parentSubsystem>
+</mdclass:Subsystem>

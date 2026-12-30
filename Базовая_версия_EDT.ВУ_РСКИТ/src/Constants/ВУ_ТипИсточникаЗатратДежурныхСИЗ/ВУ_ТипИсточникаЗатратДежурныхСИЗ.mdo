@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="6f6f954a-4fb6-4338-aba8-b19944e76ec3">
+  <producedTypes>
+    <managerType typeId="bb53b357-f749-476b-b2c6-51a7ad1be33d" valueTypeId="feec288b-8df5-471a-a1ec-2405b5abd37a"/>
+    <valueManagerType typeId="b24d3d01-7c51-434b-9b99-c516654ce6d5" valueTypeId="acee3648-6c13-473f-96d9-834fe1d36a84"/>
+    <valueKeyType typeId="0d8cc222-ac2b-4424-b2bd-785db05be8a9" valueTypeId="d730ad93-d0bb-4969-87a3-23bc43894250"/>
+  </producedTypes>
+  <name>ВУ_ТипИсточникаЗатратДежурныхСИЗ</name>
+  <synonym>
+    <key>ru</key>
+    <value>Тип источника затрат для Дежурных СИЗ</value>
+  </synonym>
+  <type>
+    <types>CatalogRef.ВУ_ТипыИсточниковЗатрат</types>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <defaultForm>CommonForm.ВУ_ФормаКонстантРСКИТ</defaultForm>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <choiceFoldersAndItems>FoldersAndItems</choiceFoldersAndItems>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

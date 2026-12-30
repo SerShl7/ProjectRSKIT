@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:ScheduledJob xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="f145fbb4-580e-4575-9b3f-62f18597e7a2">
+  <name>ВУ_ЗапросВыдачиВозвраты</name>
+  <synonym>
+    <key>ru</key>
+    <value>Запрос Выдачи/Возвраты</value>
+  </synonym>
+  <methodName>CommonModule.ВУ_ТранзакцииВызовСервера.ЗапросВыдачиВозвраты</methodName>
+  <description>ЗапросВыдачиВозвраты</description>
+  <use>true</use>
+  <predefined>true</predefined>
+  <restartCountOnFailure>3</restartCountOnFailure>
+  <restartIntervalOnFailure>60</restartIntervalOnFailure>
+</mdclass:ScheduledJob>

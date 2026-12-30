@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="10816db9-01c4-46f0-acaa-609ee3d75d83">
+  <name>ВУ_ИсточникиЗатрат</name>
+  <synonym>
+    <key>ru</key>
+    <value>Источники затрат</value>
+  </synonym>
+  <includeHelpInContents>true</includeHelpInContents>
+  <includeInCommandInterface>true</includeInCommandInterface>
+  <content>Catalog.ВУ_ТипыИсточниковЗатрат</content>
+  <content>Catalog.ВУ_ИсточникиЗатрат</content>
+  <content>InformationRegister.ВУ_ИсточникиЗатратСотрудников</content>
+  <parentSubsystem>Subsystem.ВУ_РСКИТ</parentSubsystem>
+</mdclass:Subsystem>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:SessionParameter xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="c1aa75fb-3e9a-442d-9c58-f0aad5293e4a" extendedConfigurationObject="3c8da683-3e01-4b29-ad1b-97a669b21d41">
+  <name>ТекущийПользователь</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:SessionParameterExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    <typeExtension>
+      <types>
+        <state>Checked</state>
+        <type>CatalogRef.Пользователи</type>
+      </types>
+    </typeExtension>
+  </extension>
+</mdclass:SessionParameter>

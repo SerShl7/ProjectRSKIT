@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="04a9e1f4-e69d-4e4a-a7f1-b9f12920825e">
+  <producedTypes>
+    <managerType typeId="56b205b9-ca52-43cf-a477-351946556a33" valueTypeId="1a4d0db9-ab3e-42a1-812d-ce8bd9d164b6"/>
+    <valueManagerType typeId="cc00d658-66c2-465d-858c-93e211554d61" valueTypeId="40e5067e-2388-4dc3-b15c-dc35057bbcae"/>
+    <valueKeyType typeId="96e98339-7d7e-4e10-818d-f998f7450afc" valueTypeId="9139b02f-b772-4f1b-b77f-9953a01e3109"/>
+  </producedTypes>
+  <name>ВУ_ПунктНормы</name>
+  <synonym>
+    <key>ru</key>
+    <value>Настройка Пункт Нормы</value>
+  </synonym>
+  <type>
+    <types>String</types>
+    <stringQualifiers>
+      <length>300</length>
+    </stringQualifiers>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <defaultForm>CommonForm.ВУ_ФормаПунктНормы</defaultForm>
+  <extendedPresentation>
+    <key>ru</key>
+    <value>Настройка пункта норм</value>
+  </extendedPresentation>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

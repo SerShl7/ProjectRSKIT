@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="da4f6b3b-3473-42d1-8e11-5eb89797a54a">
+  <name>ВУ_СкладыИАппараты</name>
+  <synonym>
+    <key>ru</key>
+    <value>Склады и аппараты</value>
+  </synonym>
+  <includeHelpInContents>true</includeHelpInContents>
+  <includeInCommandInterface>true</includeInCommandInterface>
+  <picture xsi:type="core:PictureRef">
+    <picture>CommonPicture.ВУ_ТоварныеЗапасы</picture>
+  </picture>
+  <content>Catalog.Склады</content>
+  <content>Catalog.ВУ_ВендинговыеАппараты</content>
+  <content>InformationRegister.ВУ_РаскладкаВЯчейках</content>
+  <content>InformationRegister.ВУ_РаскладкаВАппарате</content>
+  <content>CommonForm.ВУ_ФормаКонстантРСКИТ</content>
+  <content>Report.ВУ_РаскладкаВАппарате</content>
+  <content>Report.ВУ_РаскладкаВЯчейках</content>
+  <content>DataProcessor.КонсольЗапросов</content>
+  <parentSubsystem>Subsystem.ВУ_РСКИТ</parentSubsystem>
+</mdclass:Subsystem>
